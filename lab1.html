@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Student Portal</title>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="root"></div>
+
+    <script type="text/babel" data-presets="react">
+
+        function WelcomeCard() {
+
+            const studentName = "Sanjai";
+
+            return (
+                <div style={{
+                    minHeight: "100vh",
+                    backgroundColor: "#eef3f8",
+                    display: "flex",
+                    justifyContent: "center",
+                    alignItems: "center",
+                    fontFamily: "Arial, sans-serif"
+                }}>
+
+                    <div style={{
+                        width: "380px",
+                        backgroundColor: "white",
+                        padding: "40px",
+                        textAlign: "center",
+                        borderRadius: "12px",
+                        boxShadow: "0 8px 25px rgba(0,0,0,0.12)"
+                    }}>
+
+                        <div style={{
+                            width: "70px",
+                            height: "70px",
+                            margin: "0 auto 20px",
+                            backgroundColor: "#2563eb",
+                            borderRadius: "50%",
+                            display: "flex",
+                            justifyContent: "center",
+                            alignItems: "center",
+                            fontSize: "32px"
+                        }}>
+                            🎓
+                        </div>
+
+                        <h1 style={{
+                            color: "#1e293b",
+                            marginBottom: "10px"
+                        }}>
+                            Welcome, {studentName}!
+                        </h1>
+
+                        <p style={{
+                            color: "#64748b",
+                            fontSize: "16px",
+                            marginBottom: "25px"
+                        }}>
+                            Welcome to the Student Portal
+                        </p>
+
+                        <div style={{
+                            backgroundColor: "#f1f5f9",
+                            padding: "15px",
+                            borderRadius: "8px",
+                            textAlign: "left",
+                            marginBottom: "25px"
+                        }}>
+                            <p>📚 Learn Something New</p>
+                            <p>🚀 Build Your Skills</p>
+                            <p>💡 Create Your Future</p>
+                        </div>
+
+                        <button style={{
+                            backgroundColor: "#2563eb",
+                            color: "white",
+                            border: "none",
+                            padding: "12px 28px",
+                            borderRadius: "6px",
+                            fontSize: "15px",
+                            cursor: "pointer"
+                        }}>
+                            Enter Portal
+                        </button>
+
+                    </div>
+
+                </div>
+            );
+        }
+
+        function App() {
+            return <WelcomeCard />;
+        }
+
+        const root = ReactDOM.createRoot(
+            document.getElementById("root")
+        );
+
+        root.render(<App />);
+
+    </script>
+
+</body>
+</html>
